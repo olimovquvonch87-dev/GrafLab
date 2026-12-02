@@ -17,3 +17,6 @@ GrafLab — Diskret tuzilmalar faniga mo‘ljallangan, brauzerda ishlaydigan int
 
 ## Fan
 Diskret tuzilmalar — graf nazariyasi va graf algoritmlari.
+
+
+GitHub Pages deployment is configured through the repository Actions workflow.
