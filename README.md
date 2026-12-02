@@ -20,3 +20,6 @@ Diskret tuzilmalar — graf nazariyasi va graf algoritmlari.
 
 
 GitHub Pages deployment is configured through the repository Actions workflow.
+
+
+Pages source: main branch, repository root.
